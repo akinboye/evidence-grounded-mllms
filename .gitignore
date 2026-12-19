@@ -1,0 +1,18 @@
+# datasets and downloads (fetched by scripts/download_datasets.py)
+/data/
+/unused_dataset/
+# model checkpoints
+*.pt
+*.safetensors
+# documents (submitted separately)
+*.docx
+*.pdf
+~$*
+# python / misc
+__pycache__/
+*.pyc
+.env
+*.offset
+# local download logs
+/models_log.txt
+/siglip*_log.txt

@@ -1,0 +1,44 @@
+[
+ {
+  "detector": "Synthetic",
+  "split": "random",
+  "accuracy": 0.6936666666666667,
+  "f1": 0.5873372249663225,
+  "auroc": 0.8403255555555555
+ },
+ {
+  "detector": "Synthetic",
+  "split": "popular",
+  "accuracy": 0.6263333333333333,
+  "f1": 0.44641975308641973,
+  "auroc": 0.6489368888888889
+ },
+ {
+  "detector": "Synthetic",
+  "split": "adversarial",
+  "accuracy": 0.5453333333333333,
+  "f1": 0.2345679012345679,
+  "auroc": 0.5950195555555556
+ },
+ {
+  "detector": "Synthetic \u2192 M-HalDetect",
+  "split": "random",
+  "accuracy": 0.5053333333333333,
+  "f1": 0.028795811518324606,
+  "auroc": 0.5504364444444444
+ },
+ {
+  "detector": "Synthetic \u2192 M-HalDetect",
+  "split": "popular",
+  "accuracy": 0.498,
+  "f1": 0.0,
+  "auroc": 0.49846488888888896
+ },
+ {
+  "detector": "Synthetic \u2192 M-HalDetect",
+  "split": "adversarial",
+  "accuracy": 0.49933333333333335,
+  "f1": 0.005298013245033113,
+  "auroc": 0.5234571111111112
+ }
+]

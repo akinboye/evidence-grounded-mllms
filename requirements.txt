@@ -1,0 +1,18 @@
+# PyTorch with CUDA: install from https://pytorch.org (tested with torch 2.11.0+cu128)
+torch
+transformers==4.57.6
+accelerate
+bitsandbytes
+qwen-vl-utils
+huggingface_hub
+sentence-transformers
+faiss-cpu
+scikit-learn==1.7.2
+numpy
+pillow
+ijson
+requests
+matplotlib
+python-docx
+gdown
+# Qwen2.5-VL-7B is served by Ollama (https://ollama.com): ollama pull qwen2.5vl:7b

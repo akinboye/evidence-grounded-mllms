@@ -1,0 +1,41 @@
+{
+ "n": 150,
+ "recall_at_3": 0.48,
+ "rag_acc_when_recalled": 0.4305555555555556,
+ "rag_acc_when_missed": 0.10256410256410256,
+ "helped": 16,
+ "hurt": 7,
+ "policies": [
+  {
+   "policy": "never retrieve",
+   "accuracy": 0.2,
+   "retrieval_rate": 0.0,
+   "latency_s": 0.9883798376719157
+  },
+  {
+   "policy": "always retrieve",
+   "accuracy": 0.26,
+   "retrieval_rate": 1.0,
+   "latency_s": 1.2262256797154745
+  },
+  {
+   "policy": "retrieve if confidence < 0.5",
+   "accuracy": 0.22666666666666666,
+   "retrieval_rate": 0.46,
+   "latency_s": 1.0977889250119528
+  },
+  {
+   "policy": "retrieve if confidence < 0.7",
+   "accuracy": 0.24666666666666667,
+   "retrieval_rate": 0.6866666666666666,
+   "latency_s": 1.1517006492084927
+  },
+  {
+   "policy": "retrieve if confidence < 0.9",
+   "accuracy": 0.26666666666666666,
+   "retrieval_rate": 0.8466666666666667,
+   "latency_s": 1.1897559839354621
+  }
+ ],
+ "entity_id_acc": 0.64
+}

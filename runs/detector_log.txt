@@ -1,0 +1,157 @@
+=== det_syn  19:58:13
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+train: 8000 images, 133558 claims (sup 47379, con 43267, unv 42912, not-sup-unknown 0); pos_weight sup 1.82
+trainable parameters: 10.0M
+  ep 1 step 50/667 loss 1.2938 (0.42 s/batch)
+  ep 1 step 100/667 loss 0.8179 (0.42 s/batch)
+  ep 1 step 150/667 loss 0.7423 (0.42 s/batch)
+  ep 1 step 200/667 loss 0.7495 (0.43 s/batch)
+  ep 1 step 250/667 loss 0.6747 (0.43 s/batch)
+  ep 1 step 300/667 loss 0.6372 (0.44 s/batch)
+  ep 1 step 350/667 loss 0.6426 (0.44 s/batch)
+  ep 1 step 400/667 loss 0.6218 (0.44 s/batch)
+  ep 1 step 450/667 loss 0.6212 (0.44 s/batch)
+  ep 1 step 500/667 loss 0.6038 (0.45 s/batch)
+  ep 1 step 550/667 loss 0.6062 (0.45 s/batch)
+  ep 1 step 600/667 loss 0.5940 (0.45 s/batch)
+  ep 1 step 650/667 loss 0.5775 (0.45 s/batch)
+epoch 1 synthetic_val: F1(not sup) 0.883 AUROC 0.948 | 3-way acc 0.858 macroF1 0.857 | conflict AUROC 0.869
+epoch 1 mhaldetect_dev: F1(not sup) 0.391 AUROC 0.552
+  new best 0.8574 -> C:\Users\maila\Downloads\MLFinalProject\runs\det_syn\best.pt
+=== det_claim_only  20:03:44
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+train: 8000 images, 133558 claims (sup 47379, con 43267, unv 42912, not-sup-unknown 0); pos_weight sup 1.82
+trainable parameters: 10.0M
+  ep 1 step 50/667 loss 1.3140 (0.40 s/batch)
+  ep 1 step 100/667 loss 0.8261 (0.40 s/batch)
+  ep 1 step 150/667 loss 0.7356 (0.41 s/batch)
+  ep 1 step 200/667 loss 0.7400 (0.41 s/batch)
+  ep 1 step 250/667 loss 0.6877 (0.41 s/batch)
+  ep 1 step 300/667 loss 0.6569 (0.41 s/batch)
+  ep 1 step 350/667 loss 0.6800 (0.41 s/batch)
+  ep 1 step 400/667 loss 0.6559 (0.41 s/batch)
+  ep 1 step 450/667 loss 0.6572 (0.41 s/batch)
+  ep 1 step 500/667 loss 0.6569 (0.41 s/batch)
+  ep 1 step 550/667 loss 0.6521 (0.42 s/batch)
+  ep 1 step 600/667 loss 0.6427 (0.42 s/batch)
+  ep 1 step 650/667 loss 0.6334 (0.42 s/batch)
+epoch 1 synthetic_val: F1(not sup) 0.865 AUROC 0.937 | 3-way acc 0.837 macroF1 0.836 | conflict AUROC 0.843
+epoch 1 mhaldetect_dev: F1(not sup) 0.372 AUROC 0.548
+  new best 0.8358 -> C:\Users\maila\Downloads\MLFinalProject\runs\det_claim_only\best.pt
+=== det_mhal  20:08:50
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+train: 9607 images, 49302 claims (sup 35062, con 0, unv 0, not-sup-unknown 14240); pos_weight sup 0.41
+trainable parameters: 10.0M
+  ep 1 step 50/1602 loss 0.3626 (0.30 s/batch)
+  ep 1 step 100/1602 loss 0.3375 (0.30 s/batch)
+  ep 1 step 150/1602 loss 0.3131 (0.31 s/batch)
+  ep 1 step 200/1602 loss 0.2843 (0.31 s/batch)
+  ep 1 step 250/1602 loss 0.2984 (0.31 s/batch)
+  ep 1 step 300/1602 loss 0.2875 (0.31 s/batch)
+  ep 1 step 350/1602 loss 0.2738 (0.31 s/batch)
+  ep 1 step 400/1602 loss 0.2932 (0.31 s/batch)
+  ep 1 step 450/1602 loss 0.2885 (0.31 s/batch)
+  ep 1 step 500/1602 loss 0.2655 (0.31 s/batch)
+  ep 1 step 550/1602 loss 0.2787 (0.31 s/batch)
+  ep 1 step 600/1602 loss 0.2653 (0.31 s/batch)
+  ep 1 step 650/1602 loss 0.2821 (0.31 s/batch)
+  ep 1 step 700/1602 loss 0.2684 (0.31 s/batch)
+  ep 1 step 750/1602 loss 0.2766 (0.31 s/batch)
+  ep 1 step 800/1602 loss 0.2650 (0.31 s/batch)
+epoch 1 mhaldetect_dev: F1(not sup) 0.662 AUROC 0.868
+  new best 0.6617 -> C:\Users\maila\Downloads\MLFinalProject\runs\det_mhal\best.pt
+  ep 2 step 850/1602 loss 0.2703 (0.27 s/batch)
+  ep 2 step 900/1602 loss 0.2462 (0.27 s/batch)
+  ep 2 step 950/1602 loss 0.2468 (0.28 s/batch)
+  ep 2 step 1000/1602 loss 0.2518 (0.27 s/batch)
+  ep 2 step 1050/1602 loss 0.2532 (0.28 s/batch)
+  ep 2 step 1100/1602 loss 0.2477 (0.28 s/batch)
+  ep 2 step 1150/1602 loss 0.2539 (0.28 s/batch)
+  ep 2 step 1200/1602 loss 0.2592 (0.28 s/batch)
+  ep 2 step 1250/1602 loss 0.2584 (0.28 s/batch)
+  ep 2 step 1300/1602 loss 0.2560 (0.28 s/batch)
+  ep 2 step 1350/1602 loss 0.2400 (0.28 s/batch)
+  ep 2 step 1400/1602 loss 0.2585 (0.28 s/batch)
+  ep 2 step 1450/1602 loss 0.2425 (0.28 s/batch)
+  ep 2 step 1500/1602 loss 0.2356 (0.28 s/batch)
+  ep 2 step 1550/1602 loss 0.2465 (0.28 s/batch)
+  ep 2 step 1600/1602 loss 0.2458 (0.28 s/batch)
+epoch 2 mhaldetect_dev: F1(not sup) 0.665 AUROC 0.870
+  new best 0.6651 -> C:\Users\maila\Downloads\MLFinalProject\runs\det_mhal\best.pt
+=== det_syn_mhal  20:17:16
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+loaded runs/det_syn/best.pt
+train: 9607 images, 49302 claims (sup 35062, con 0, unv 0, not-sup-unknown 14240); pos_weight sup 0.41
+trainable parameters: 10.0M
+  ep 1 step 50/1602 loss 0.4099 (0.30 s/batch)
+  ep 1 step 100/1602 loss 0.3389 (0.30 s/batch)
+  ep 1 step 150/1602 loss 0.3180 (0.30 s/batch)
+  ep 1 step 200/1602 loss 0.2846 (0.30 s/batch)
+  ep 1 step 250/1602 loss 0.2914 (0.30 s/batch)
+  ep 1 step 300/1602 loss 0.2875 (0.30 s/batch)
+  ep 1 step 350/1602 loss 0.2731 (0.30 s/batch)
+  ep 1 step 400/1602 loss 0.2916 (0.30 s/batch)
+  ep 1 step 450/1602 loss 0.2858 (0.30 s/batch)
+  ep 1 step 500/1602 loss 0.2642 (0.30 s/batch)
+  ep 1 step 550/1602 loss 0.2811 (0.30 s/batch)
+  ep 1 step 600/1602 loss 0.2655 (0.30 s/batch)
+  ep 1 step 650/1602 loss 0.2853 (0.30 s/batch)
+  ep 1 step 700/1602 loss 0.2692 (0.30 s/batch)
+  ep 1 step 750/1602 loss 0.2807 (0.30 s/batch)
+  ep 1 step 800/1602 loss 0.2635 (0.30 s/batch)
+epoch 1 mhaldetect_dev: F1(not sup) 0.641 AUROC 0.861
+  new best 0.6412 -> C:\Users\maila\Downloads\MLFinalProject\runs\det_syn_mhal\best.pt
+  ep 2 step 850/1602 loss 0.2663 (0.28 s/batch)
+  ep 2 step 900/1602 loss 0.2468 (0.28 s/batch)
+  ep 2 step 950/1602 loss 0.2471 (0.29 s/batch)
+  ep 2 step 1000/1602 loss 0.2525 (0.29 s/batch)
+  ep 2 step 1050/1602 loss 0.2499 (0.29 s/batch)
+  ep 2 step 1100/1602 loss 0.2466 (0.29 s/batch)
+  ep 2 step 1150/1602 loss 0.2548 (0.29 s/batch)
+  ep 2 step 1200/1602 loss 0.2600 (0.29 s/batch)
+  ep 2 step 1250/1602 loss 0.2572 (0.29 s/batch)
+  ep 2 step 1300/1602 loss 0.2518 (0.29 s/batch)
+  ep 2 step 1350/1602 loss 0.2414 (0.29 s/batch)
+  ep 2 step 1400/1602 loss 0.2577 (0.29 s/batch)
+  ep 2 step 1450/1602 loss 0.2385 (0.29 s/batch)
+  ep 2 step 1500/1602 loss 0.2338 (0.29 s/batch)
+  ep 2 step 1550/1602 loss 0.2438 (0.29 s/batch)
+  ep 2 step 1600/1602 loss 0.2469 (0.29 s/batch)
+epoch 2 mhaldetect_dev: F1(not sup) 0.663 AUROC 0.864
+  new best 0.6628 -> C:\Users\maila\Downloads\MLFinalProject\runs\det_syn_mhal\best.pt
+=== eval det_syn  20:25:27
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+loaded runs/det_syn/best.pt
+synthetic_test: F1(not sup) 0.881 AUROC 0.951 | 3-way acc 0.858 macroF1 0.856 | conflict AUROC 0.876
+mhaldetect_test: F1(not sup) 0.496 AUROC 0.554
+=== eval det_claim_only  20:26:06
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+loaded runs/det_claim_only/best.pt
+synthetic_test: F1(not sup) 0.865 AUROC 0.940 | 3-way acc 0.838 macroF1 0.836 | conflict AUROC 0.855
+mhaldetect_test: F1(not sup) 0.448 AUROC 0.524
+=== eval det_mhal  20:26:44
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+loaded runs/det_mhal/best.pt
+synthetic_test: F1(not sup) 0.182 AUROC 0.599 | 3-way acc 0.369 macroF1 0.204 | conflict AUROC 0.553
+mhaldetect_test: F1(not sup) 0.735 AUROC 0.856
+=== eval det_syn_mhal  20:27:22
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+loaded runs/det_syn_mhal/best.pt
+synthetic_test: F1(not sup) 0.217 AUROC 0.676 | 3-way acc 0.394 macroF1 0.259 | conflict AUROC 0.755
+mhaldetect_test: F1(not sup) 0.741 AUROC 0.854
+=== score POPE  20:28:01
+`torch_dtype` is deprecated! Use `dtype` instead!
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+scored 9000 POPE claims -> runs/pope_detector_syn_mhal.jsonl
+`torch_dtype` is deprecated! Use `dtype` instead!
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+scored 9000 POPE claims -> runs/pope_detector_syn.jsonl
+=== done  20:31:11
